@@ -4,8 +4,8 @@ A local-first collection catalog and custom database for Obsidian. Organize phys
 
 ## Screenshots
 
-![Collection Grid & Detail Drawer](assets/grid-detail.png)
-![Custom Table View](assets/table-view.png)
+![Collection Grid & Detail Drawer](assets/table-view.png)
+![Custom Table View](assets/list-view.png)
 ![Live Schema Editor](assets/schema-editor.png)
 ![Add Item & Markdown Preview](assets/add-preview.png)
 
@@ -26,13 +26,13 @@ A local-first collection catalog and custom database for Obsidian. Organize phys
 
 ## Installation
 
-### Via BRAT
-1. Install the **BRAT** plugin in Obsidian.
-2. Open BRAT settings, click **Add Beta plugin**, and enter `fjordor-dev/collectdeck`.
-3. Enable **CollectDeck** under **Settings -> Community plugins**.
+### From Obsidian Community Plugins
+1. Open **Settings -> Community plugins** in Obsidian.
+2. Click **Browse** and search for **CollectDeck**.
+3. Click **Install**, then **Enable**.
 
 ### Manual Installation
-1. Download `main.js`, `manifest.json`, and `styles.css` from the latest GitHub Release.
+1. Download `main.js`, `manifest.json`, and `styles.css` from the latest [GitHub Release](https://github.com/fjordor-dev/collectdeck/releases).
 2. Place them in `<vault>/.obsidian/plugins/collectdeck/`.
 3. Reload Obsidian and enable **CollectDeck** in **Settings -> Community plugins**.
 
