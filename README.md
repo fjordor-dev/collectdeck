@@ -4,8 +4,8 @@ A local-first collection catalog and custom database for Obsidian. Organize phys
 
 ## Screenshots
 
-![Collection Grid & Detail Drawer](assets/grid-detail.png)
-![Custom Table View](assets/table-view.png)
+![Collection Grid & Detail Drawer](assets/table-view.png)
+![Custom Table View](assets/list-view.png)
 ![Live Schema Editor](assets/schema-editor.png)
 ![Add Item & Markdown Preview](assets/add-preview.png)
 
