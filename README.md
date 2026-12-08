@@ -1,0 +1,41 @@
+# CollectDeck
+
+A local-first collection catalog and custom database for Obsidian. Organize physical collections—typewriters, fountain pens, inks, analog cameras, watches, trading cards, vinyl pressings, minerals, mechanical keyboards, or anything else—inside ordinary Markdown notes with YAML frontmatter.
+
+## Screenshots
+
+![Collection Grid & Detail Drawer](assets/grid-detail.png)
+![Custom Table View](assets/table-view.png)
+![Live Schema Editor](assets/schema-editor.png)
+![Add Item & Markdown Preview](assets/add-preview.png)
+
+## Features
+
+- **Multiple Collections (Decks):** Switch between independent collections via top tabs, each mapped to its own vault folder and optional photo subfolder.
+- **Custom Schema Editor:** Define custom fields per collection (`text`, `number`, `currency`, `date`, `select`, `checkbox`, and `deck_link`), pick up to 3 fields to show on cards, and tailor custom statuses per collection.
+- **Cross-Deck Linking & Backlinks:** Link items across collections (for example, link a fountain pen to the exact ink it is currently loaded with) with 1-click jumping and automatic backlinks.
+- **Multi-Photo Gallery & Lightbox:** Attach multiple local photos per item, choose a cover photo, view images in a keyboard-navigable lightbox, and auto-compress uploads below a configurable KB limit (default 50 KB).
+- **Collector Tools (All Optional):**
+  - Grail / Favorite marking and `Pick Random` rotation picker.
+  - Dynamic field filters and instant reset.
+  - Reference URLs, custom per-deck database lookup templates, and market comps links.
+  - Collapsible Provenance callouts, interactive Restoration & Parts checklists, and timestamped Maintenance Logs (with optional Daily Note mirroring).
+  - Collector Insights dashboard, Archive/Box Labels, CSV Import & Export, and Markdown Catalog Reports.
+- **Optional Valuation:** Hide prices, purchase history, and the summary stats bar completely if your hobby is not about money.
+- **Mobile Ready:** Collapsible mobile menu, 2-column card grid, and full-screen detail drawer on small screens.
+
+## Installation
+
+### Via BRAT
+1. Install the **BRAT** plugin in Obsidian.
+2. Open BRAT settings, click **Add Beta plugin**, and enter `fjordor-dev/collectdeck`.
+3. Enable **CollectDeck** under **Settings -> Community plugins**.
+
+### Manual Installation
+1. Download `main.js`, `manifest.json`, and `styles.css` from the latest GitHub Release.
+2. Place them in `<vault>/.obsidian/plugins/collectdeck/`.
+3. Reload Obsidian and enable **CollectDeck** in **Settings -> Community plugins**.
+
+## License
+
+MIT

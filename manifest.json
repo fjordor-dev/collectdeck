@@ -1,0 +1,10 @@
+{
+  "id": "collectdeck",
+  "name": "CollectDeck",
+  "version": "0.4.2",
+  "minAppVersion": "1.5.0",
+  "description": "A local-first collection catalog and custom database. Track items, custom fields, cross-deck links, insights, CSV import/export, compressed photos, and maintenance logs.",
+  "author": "fjordor-dev",
+  "authorUrl": "https://github.com/fjordor-dev",
+  "isDesktopOnly": false
+}
